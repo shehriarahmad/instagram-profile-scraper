@@ -88,7 +88,7 @@ Create a file containing the URLs you want to scrape. Supported formats are:
 ```text
 https://instagram.com/cristiano
 https://instagram.com/leomessi
-@therock
+therock
 ```
 
 Run the scraper with the file:
